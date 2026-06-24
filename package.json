@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Unified Student Skill Portfolio Hub Full-Stack Application",
   "scripts": {
-    "install-client": "npm install --prefix client --legacy-peer-deps",
+    "install-client": "npm install --prefix client --legacy-peer-deps --include=dev",
     "install-server": "npm install --prefix server",
     "build-client": "npm run build --prefix client",
     "build": "npm run install-client && npm run build-client && npm run install-server",
